@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "name": "Python Basics",
+    "description": "Learn Python fundamentals",
+    "target_date": "2025-12-31",
+    "status": "Not Started",
+    "created_at": "2025-11-04 10:30:00"
+  },
+  {
+    "id": 2,
+    "name": "Data Analysis with Pandas",
+    "description": "Master data manipulation and cleaning using the Pandas library",
+    "target_date": "2026-03-31",
+    "status": "In Progress",
+    "created_at": "2026-01-05 09:15:00"
+  },
+  {
+    "id": 3,
+    "name": "Web Scraping Beautiful Soup",
+    "description": "Extract data from websites and parse HTML efficiently",
+    "target_date": "2026-05-15",
+    "status": "Not Started",
+    "created_at": "2026-01-10 14:22:00"
+  },
+  {
+    "id": 4,
+    "name": "Building APIs with FastAPI",
+    "description": "Create high-performance web APIs using modern Python features",
+    "target_date": "2026-08-30",
+    "status": "Not Started",
+    "created_at": "2026-02-01 11:05:00"
+  },
+  {
+    "id": 5,
+    "name": "Object-Oriented Programming",
+    "description": "Deep dive into classes, inheritance, and clean code principles",
+    "target_date": "2026-10-15",
+    "status": "Not Started",
+    "created_at": "2026-03-01 08:30:00"
+  },
+  {
+    "id": 6,
+    "name": "SQL and PostgreSQL Basics",
+    "description": "Connect Python apps to relational databases and write queries",
+    "target_date": "2026-12-20",
+    "status": "Not Started",
+    "created_at": "2026-03-15 13:45:00"
+  },
+  {
+    "id": 7,
+    "name": "Testing with Pytest",
+    "description": "Write robust unit tests and implementation tests for your code",
+    "target_date": "2027-02-10",
+    "status": "Not Started",
+    "created_at": "2027-01-05 10:00:00"
+  },
+  {
+    "id": 8,
+    "name": "Introduction to Machine Learning",
+    "description": "Build predictive models using Scikit-Learn and regression techniques",
+    "target_date": "2027-04-30",
+    "status": "Not Started",
+    "created_at": "2027-01-20 16:15:00"
+  },
+  {
+    "id": 9,
+    "name": "Docker for Python Developers",
+    "description": "Containerize your Python applications for seamless deployment",
+    "target_date": "2027-06-15",
+    "status": "Not Started",
+    "created_at": "2027-02-11 09:20:00"
+  },
+  {
+    "id": 10,
+    "name": "Data Visualization with Seaborn",
+    "description": "Create beautiful statistical charts and informative dashboards",
+    "target_date": "2027-08-01",
+    "status": "Not Started",
+    "created_at": "2027-03-02 11:10:00"
+  },
+  {
+    "id": 11,
+    "name": "Django Basics",
+    "description": "Learn Django",
+    "target_date": "2026-01-15",
+    "status": "Not Started",
+    "created_at": "2026-07-02T09:48:37.219Z"
+  }
+]
